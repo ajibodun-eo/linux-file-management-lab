@@ -1,0 +1,5 @@
+TECHCORP ADMINISTRATION DEPARTMENT
+
+Department: Administration
+Purpose: Manage company operations and records.
+Status: Active
